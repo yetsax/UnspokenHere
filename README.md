@@ -1,18 +1,18 @@
 <img src="brand/logo-mark.png" height="56" alt="">
 
-# Unspoken Kanal
+# Unspoken Here
 
 **Write anonymously.**
 
 An anonymous, two-way contact channel for schools, workplaces and teams. It needs no app and no account, and the server cannot read what is written.
 
-**Live:** [kanal.unspokenhere.com](https://kanal.unspokenhere.com) · part of [unspokenhere.com](https://unspokenhere.com)
+**Live:** [unspokenhere.com](https://unspokenhere.com) · [try the demo](https://unspokenhere.com/?lang=en&demo=school)
 
-![The Kanal front page and a pupil writing on a phone](brand/cover.png)
+![An example inbox and someone writing on a phone](brand/cover.png)
 
 A school counsellor, a works council or a student union opens a channel and hangs up a QR poster. Anyone who scans it can write without giving a name, an e-mail address or a phone number. They get a short code, and with it they can come back later, from any device, read the answer and keep talking. Messages, photos and voice messages are encrypted in the browser before they leave it. The server only ever stores ciphertext.
 
-> This repository is the project page: what it does, how it is built, and its security model. The source code is private.
+> This repository is the project page: what it does, how it is built, and its security model. The source code is private. All names, codes and messages in the pictures are made up.
 
 ## Highlights
 
@@ -31,7 +31,7 @@ Anonymous reporting tools tend to fall into two groups.
 | --- | :---: | :---: | :---: |
 | Feedback forms | ✓ | | |
 | Whistleblowing systems for journalists | | ✓ | ✓ |
-| **Unspoken Kanal** | ✓ | ✓ | ✓ |
+| **Unspoken Here** | ✓ | ✓ | ✓ |
 
 Forms are easy but one-way, and whoever runs them reads everything. Systems built for journalists are strong but need Tor, servers and training. This project tries to be as easy as a form, as natural as a chat, and built so that the people running the server don't have to be trusted with what is written.
 
@@ -54,9 +54,9 @@ Anonymous channels have one big weakness: anyone can write, including people who
 
 | | |
 | --- | --- |
-| ![Inbox with a witness report linked to the original](screenshots/18-witness-linked.png) | **Inbox** with status labels, close and block, and a link between a report and its witnesses.<br><br>**Templates** for a school, a workplace, a building, a club, or a person, with questions that help people write. |
+| ![Inbox with a witness report linked to the original](screenshots/18-witness-linked.png) | **Inbox** with status labels, close and block, and a link between a report and its witnesses.<br><br>**Set up in steps**, with a preview of what the writer will see. Templates for a school, a university, a workplace, a building, a club or a person bring questions that help people write. |
 | ![Team](screenshots/12-team.png) | **Team access.** Every member has an own code. Removing someone kills their code and renews the channel's key, without reprinting the poster.<br><br>**Self-deleting messages** after 1, 7 or 30 days.<br><br>**Public numbers, optional.** How many wrote, how many got an answer, how fast. Numbers only, and nothing until five people have written. |
-| ![Poster](screenshots/08-poster.png) | **Printable poster** with a QR code. |
+| ![Poster](screenshots/08-poster.png) | **Printable poster** with a QR code, in designs for a school, a workplace or a home, or plain. The QR code can also be saved as a file for your own poster. |
 
 ### For anyone who wants to check
 
@@ -124,21 +124,23 @@ The full list is in [SECURITY.md](SECURITY.md). The most important ones:
 
 ## Status
 
-Live at [kanal.unspokenhere.com](https://kanal.unspokenhere.com) since November 2026, with 45 automated tests. Not independently audited. If you run a counselling office, a student union or a works council and would like to try it, open an issue.
+Live since November 2026, with 45 automated tests. Not independently audited. If you run a counselling office, a student union or a works council and would like to try it, open an issue.
 
 ## More screenshots
 
 | | | |
 | --- | --- | --- |
-| ![Home](screenshots/01-home.png) | ![New channel from a template](screenshots/02-new-channel.png) | ![Channel created](screenshots/03-channel-open.png) |
+| ![Home](screenshots/01-home.png) | ![A new channel with a preview](screenshots/02-new-channel.png) | ![Channel created](screenshots/03-channel-open.png) |
 | ![Sent](screenshots/05-writer-sent.png) | ![Answer arrived](screenshots/07-writer-answer.png) | ![Photo attached](screenshots/19-photo-attached.png) |
 | ![Invitations](screenshots/13-invitations.png) | ![How a ticket works](screenshots/14-ticket-how.png) | ![Writing as verified](screenshots/16-verified-write.png) |
-| ![Turkish](screenshots/20-home-turkish.png) | ![Dark mode](screenshots/21-dark.png) | ![German](screenshots/24-home-german-phone.png) |
+| ![Turkish](screenshots/20-home-turkish.png) | ![Opening a channel, dark mode](screenshots/21-dark.png) | ![German](screenshots/24-home-german-phone.png) |
 | ![How it works, dark](screenshots/22-how-it-works.png) | ![Inbox](screenshots/06-inbox.png) | ![Poster](screenshots/08-poster.png) |
 
-## Part of Unspoken Here
+## Two addresses, one service
 
-Kanal is one of the two doors of [unspokenhere.com](https://unspokenhere.com): "talk to someone" (a random one-to-one chat that is deleted when it ends) and "write to an organisation" (Kanal). Kanal opens in the language chosen there.
+[unspokenhere.com](https://unspokenhere.com) explains the service and has a demo to try: it encrypts for real in your browser, and nothing is sent or saved. The channels themselves run on [kanal.unspokenhere.com](https://kanal.unspokenhere.com) ("Kanal" is Turkish and German for "channel"), which opens in the language chosen on the front page.
+
+The random one-to-one chat that used to be on unspokenhere.com was closed on 31 December 2026.
 
 ![unspokenhere.com](screenshots/23-unspokenhere-home.png)
 

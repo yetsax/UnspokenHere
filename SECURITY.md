@@ -1,6 +1,6 @@
 # Security notes
 
-This file says what Unspoken Kanal protects, what it does not, and why. It has not been audited by anyone outside the project. Do not rely on it where a mistake could put someone in danger.
+This file says what Unspoken Here protects (the channels on kanal.unspokenhere.com), what it does not, and why. It has not been audited by anyone outside the project. Do not rely on it where a mistake could put someone in danger.
 
 ## Who it is meant to protect
 
