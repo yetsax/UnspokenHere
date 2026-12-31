@@ -1,4 +1,4 @@
-<img src="brand/logo-mark.png" height="56" alt="">
+<img src="brand/logo-mark.png?v=2" height="56" alt="">
 
 # Unspoken Here
 
@@ -8,7 +8,7 @@ Okullar, işyerleri ve ekipler için uygulama ve hesap gerektirmeyen, sunucunun 
 
 **Canlı:** [unspokenhere.com](https://unspokenhere.com) · [demoyu dene](https://unspokenhere.com/?lang=tr&demo=school)
 
-![Örnek bir gelen kutusu ve telefondan yazan biri](brand/cover.png)
+![Örnek bir gelen kutusu ve telefondan yazan biri](brand/cover.png?v=2)
 
 Bir okul rehberlik servisi, bir işyeri temsilciliği ya da bir öğrenci birliği bir kanal açar ve QR kodlu bir afiş asar. Kodu okutan herkes isim, e-posta ya da telefon numarası vermeden yazabilir. Kısa bir kod alır ve bu kodla daha sonra, istediği cihazdan geri gelip cevabı okuyabilir, konuşmaya devam edebilir. Mesajlar, fotoğraflar ve sesli mesajlar tarayıcıda şifrelenir. Sunucu sadece şifreli metni saklar.
 

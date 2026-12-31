@@ -1,4 +1,4 @@
-<img src="brand/logo-mark.png" height="56" alt="">
+<img src="brand/logo-mark.png?v=2" height="56" alt="">
 
 # Unspoken Here
 
@@ -8,7 +8,7 @@ An anonymous, two-way contact channel for schools, workplaces and teams. It need
 
 **Live:** [unspokenhere.com](https://unspokenhere.com) · [try the demo](https://unspokenhere.com/?lang=en&demo=school)
 
-![An example inbox and someone writing on a phone](brand/cover.png)
+![An example inbox and someone writing on a phone](brand/cover.png?v=2)
 
 A school counsellor, a works council or a student union opens a channel and hangs up a QR poster. Anyone who scans it can write without giving a name, an e-mail address or a phone number. They get a short code, and with it they can come back later, from any device, read the answer and keep talking. Messages, photos and voice messages are encrypted in the browser before they leave it. The server only ever stores ciphertext.
 
@@ -41,12 +41,12 @@ Forms are easy but one-way, and whoever runs them reads everything. Systems buil
 
 | | |
 | --- | --- |
-| ![Writing on a phone](screenshots/04-writer-phone.png) | **No sign-up.** Scan, write, send. A code is shown; nothing else is asked.<br><br>**Come back anywhere.** The code opens the conversation on any device. Nobody, including the operator, can reset or recover it.<br><br>**Quick exit.** One tap blanks the page, forgets the conversation in that browser and puts another site in its place.<br><br>**Photos and voice.** Location, time and device data are stripped from photos before they leave the phone. Voice messages are played back lower and slower before sending. |
-| ![A witness adding to a report](screenshots/17-witness-write.png) | **Witness link.** Let someone who saw it add their own account. The channel sees that the two reports belong together; the two writers can't read each other.<br><br>**Deliver later.** Hold a report for up to 90 days ("after I have left this school"). Until then the channel can't see that it exists.<br><br>**Status.** See whether the report was received, is being looked into, or is resolved. |
+| ![Writing on a phone](screenshots/04-writer-phone.png?v=2) | **No sign-up.** Scan, write, send. A code is shown; nothing else is asked.<br><br>**Come back anywhere.** The code opens the conversation on any device. Nobody, including the operator, can reset or recover it.<br><br>**Quick exit.** One tap blanks the page, forgets the conversation in that browser and puts another site in its place.<br><br>**Photos and voice.** Location, time and device data are stripped from photos before they leave the phone. Voice messages are played back lower and slower before sending. |
+| ![A witness adding to a report](screenshots/17-witness-write.png?v=2) | **Witness link.** Let someone who saw it add their own account. The channel sees that the two reports belong together; the two writers can't read each other.<br><br>**Deliver later.** Hold a report for up to 90 days ("after I have left this school"). Until then the channel can't see that it exists.<br><br>**Status.** See whether the report was received, is being looked into, or is resolved. |
 
 ### Verified, still anonymous
 
-![A ticket, ready](screenshots/15-ticket-ready.png)
+![A ticket, ready](screenshots/15-ticket-ready.png?v=2)
 
 Anonymous channels have one big weakness: anyone can write, including people who aren't part of the organisation. Here a channel can hand out one-time invitations. Each one turns into a ticket that the channel signs **without seeing it** (a Chaum blind signature). The writer then shows the ticket. The channel learns "this person is one of ours" and nothing about which one. The page warns while fewer than five tickets exist, because a small crowd is easy to guess from.
 
@@ -54,16 +54,16 @@ Anonymous channels have one big weakness: anyone can write, including people who
 
 | | |
 | --- | --- |
-| ![Inbox with a witness report linked to the original](screenshots/18-witness-linked.png) | **Inbox** with status labels, close and block, and a link between a report and its witnesses.<br><br>**Set up in steps**, with a preview of what the writer will see. Templates for a school, a university, a workplace, a building, a club or a person bring questions that help people write. |
-| ![Team](screenshots/12-team.png) | **Team access.** Every member has an own code. Removing someone kills their code and renews the channel's key, without reprinting the poster.<br><br>**Self-deleting messages** after 1, 7 or 30 days.<br><br>**Public numbers, optional.** How many wrote, how many got an answer, how fast. Numbers only, and nothing until five people have written. |
-| ![Poster](screenshots/08-poster.png) | **Printable poster** with a QR code, in designs for a school, a workplace or a home, or plain. The QR code can also be saved as a file for your own poster. |
+| ![Inbox with a witness report linked to the original](screenshots/18-witness-linked.png?v=2) | **Inbox** with status labels, close and block, and a link between a report and its witnesses.<br><br>**Set up in steps**, with a preview of what the writer will see. Templates for a school, a university, a workplace, a building, a club or a person bring questions that help people write. |
+| ![Team](screenshots/12-team.png?v=2) | **Team access.** Every member has an own code. Removing someone kills their code and renews the channel's key, without reprinting the poster.<br><br>**Self-deleting messages** after 1, 7 or 30 days.<br><br>**Public numbers, optional.** How many wrote, how many got an answer, how fast. Numbers only, and nothing until five people have written. |
+| ![Poster](screenshots/08-poster.png?v=2) | **Printable poster** with a QR code, in designs for a school, a workplace or a home, or plain. The QR code can also be saved as a file for your own poster. |
 
 ### For anyone who wants to check
 
 | | |
 | --- | --- |
-| ![A tampered link is refused](screenshots/11-tampered-link.png) | **Tampered links are refused.** The QR code carries a fingerprint of the channel's key. If the server, or anyone in between, offers a different key, the page refuses before a single letter can be typed. |
-| ![Code check](screenshots/10-check.png) | **Code fingerprint.** `/check` downloads every file of the site again and shows one fingerprint. Two people can compare that they got the same code, and anyone can compare it with the fingerprint listed in [RELEASES.md](RELEASES.md). |
+| ![A tampered link is refused](screenshots/11-tampered-link.png?v=2) | **Tampered links are refused.** The QR code carries a fingerprint of the channel's key. If the server, or anyone in between, offers a different key, the page refuses before a single letter can be typed. |
+| ![Code check](screenshots/10-check.png?v=2) | **Code fingerprint.** `/check` downloads every file of the site again and shows one fingerprint. Two people can compare that they got the same code, and anyone can compare it with the fingerprint listed in [RELEASES.md](RELEASES.md). |
 
 Also: English, Turkish and German, light and dark, works on any phone browser.
 
@@ -130,11 +130,11 @@ Live since November 2026, with 45 automated tests. Not independently audited. If
 
 | | | |
 | --- | --- | --- |
-| ![Home](screenshots/01-home.png) | ![A new channel with a preview](screenshots/02-new-channel.png) | ![Channel created](screenshots/03-channel-open.png) |
-| ![Sent](screenshots/05-writer-sent.png) | ![Answer arrived](screenshots/07-writer-answer.png) | ![Photo attached](screenshots/19-photo-attached.png) |
-| ![Invitations](screenshots/13-invitations.png) | ![How a ticket works](screenshots/14-ticket-how.png) | ![Writing as verified](screenshots/16-verified-write.png) |
-| ![Turkish](screenshots/20-home-turkish.png) | ![Opening a channel, dark mode](screenshots/21-dark.png) | ![German](screenshots/24-home-german-phone.png) |
-| ![How it works, dark](screenshots/22-how-it-works.png) | ![Inbox](screenshots/06-inbox.png) | ![Poster](screenshots/08-poster.png) |
+| ![Home](screenshots/01-home.png?v=2) | ![A new channel with a preview](screenshots/02-new-channel.png?v=2) | ![Channel created](screenshots/03-channel-open.png?v=2) |
+| ![Sent](screenshots/05-writer-sent.png?v=2) | ![Answer arrived](screenshots/07-writer-answer.png?v=2) | ![Photo attached](screenshots/19-photo-attached.png?v=2) |
+| ![Invitations](screenshots/13-invitations.png?v=2) | ![How a ticket works](screenshots/14-ticket-how.png?v=2) | ![Writing as verified](screenshots/16-verified-write.png?v=2) |
+| ![Turkish](screenshots/20-home-turkish.png?v=2) | ![Opening a channel, dark mode](screenshots/21-dark.png?v=2) | ![German](screenshots/24-home-german-phone.png?v=2) |
+| ![How it works, dark](screenshots/22-how-it-works.png?v=2) | ![Inbox](screenshots/06-inbox.png?v=2) | ![Poster](screenshots/08-poster.png?v=2) |
 
 ## Two addresses, one service
 
@@ -142,7 +142,7 @@ Live since November 2026, with 45 automated tests. Not independently audited. If
 
 The random one-to-one chat that used to be on unspokenhere.com was closed on 31 December 2026.
 
-![unspokenhere.com](screenshots/23-unspokenhere-home.png)
+![unspokenhere.com](screenshots/23-unspokenhere-home.png?v=2)
 
 ---
 
